@@ -1,7 +1,7 @@
 # 🔄 Spring Transactional Either
 
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Java Version](https://img.shields.io/badge/Java-25-blue)
+![Java Version](https://img.shields.io/badge/Java-27-blue)
 ![Test Coverage](https://img.shields.io/badge/coverage-90%25-brightgreen)
 
 A Spring Boot library that extends transaction management to work seamlessly with functional programming patterns using Vavr's Either type, enabling intelligent rollback decisions based on Either left values.
@@ -56,7 +56,7 @@ Add the dependency to your `pom.xml`:
 <dependency>
     <groupId>io.github.emedina</groupId>
     <artifactId>transactional-either-spring-boot</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
 </dependency>
 ```
 
@@ -202,12 +202,12 @@ View the coverage report at `target/site/jacoco/index.html`
 
 ## 📋 Dependencies
 
-| Dependency | Version | Purpose |
-|------------|---------|---------|
-| **Spring Boot** | 4.0.1 | Core Spring Boot integration |
-| **Java** | 25+ | Runtime platform |
-| **Vavr** | 0.11.0 | Functional programming with Either |
-| **Shared Kernel Transactional** | 1.0.0 | Transaction interfaces |
+| Dependency                            | Version | Purpose                            |
+|---------------------------------------|---------|------------------------------------|
+| **Spring Boot**                       | 4.2.1   | Core Spring Boot integration       |
+| **Java**                              | 27+     | Runtime platform                   |
+| **Vavr**                              | 1.1.0   | Functional programming with Either |
+| **Architecture Kernel Transactional** | 1.1.0   | Transaction interfaces             |
 
 ### Test Dependencies
 
@@ -220,7 +220,7 @@ View the coverage report at `target/site/jacoco/index.html`
 
 ## 🔧 Build Requirements
 
-- **Java 25+**
+- **Java 27+**
 - **Maven 3.9+**
 - **Spring Boot 4.0.1+**
 
