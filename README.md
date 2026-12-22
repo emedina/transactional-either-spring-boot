@@ -24,6 +24,9 @@ This implementation is part of a comprehensive exploration of Hexagonal Architec
 - [Kindle](https://amzn.eu/d/ic50CoH)  
 - [Tapa blanda](https://amzn.eu/d/1fHOpN6)  
 
+**Published by Manning Publications:** [*Clean Applications with Hexagonal
+Architecture*](https://www.manning.com/books/clean-applications-with-hexagonal-architecture?utm_source=montenegro&utm_medium=affiliate&utm_campaign=affiliate&a_aid=montenegro)
+
 The book provides in-depth coverage of:
 
 - Functional transaction management patterns
