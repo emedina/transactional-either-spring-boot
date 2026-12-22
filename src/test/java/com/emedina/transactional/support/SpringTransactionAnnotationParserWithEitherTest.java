@@ -1,13 +1,12 @@
 package com.emedina.transactional.support;
 
-import static org.assertj.core.api.Assertions.assertThat;
-
-import java.lang.reflect.Method;
-
+import com.emedina.architecturekernel.transactional.Transactional;
 import org.junit.jupiter.api.Test;
 import org.springframework.transaction.interceptor.TransactionAttribute;
 
-import com.emedina.sharedkernel.transactional.Transactional;
+import java.lang.reflect.Method;
+
+import static org.assertj.core.api.Assertions.assertThat;
 
 /**
  * Unit tests for {@link SpringTransactionAnnotationParserWithEither}.

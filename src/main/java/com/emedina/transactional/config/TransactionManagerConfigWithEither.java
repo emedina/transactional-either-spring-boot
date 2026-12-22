@@ -1,17 +1,15 @@
 package com.emedina.transactional.config;
 
+import com.emedina.architecturekernel.transactional.Transactional;
+import com.emedina.transactional.support.SpringTransactionAnnotationParserWithEither;
+import com.emedina.transactional.support.TransactionInterceptorWithEither;
+import io.vavr.control.Either;
 import org.springframework.beans.factory.config.BeanDefinition;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.Role;
 import org.springframework.transaction.annotation.AnnotationTransactionAttributeSource;
 import org.springframework.transaction.interceptor.BeanFactoryTransactionAttributeSourceAdvisor;
-
-import com.emedina.sharedkernel.transactional.Transactional;
-import com.emedina.transactional.support.SpringTransactionAnnotationParserWithEither;
-import com.emedina.transactional.support.TransactionInterceptorWithEither;
-
-import io.vavr.control.Either;
 
 /**
  * {@code @Configuration} class that registers a custom {@link AnnotationTransactionAttributeSource}
